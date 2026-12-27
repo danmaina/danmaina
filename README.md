@@ -25,9 +25,6 @@ I am Passionate about designing and building scalable backend systems and for so
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Quarkus](https://img.shields.io/badge/-Quarkus-4695EB?style=flat&logo=quarkus&logoColor=white)
-![Java EE](https://img.shields.io/badge/-Java%20EE-007396?style=flat&logo=oracle&logoColor=white)
-![WildFly](https://img.shields.io/badge/-WildFly-FF9900?style=flat&logo=wildfly&logoColor=white)
 
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
