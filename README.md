@@ -13,7 +13,6 @@ I am Passionate about designing and building scalable backend systems and for so
 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Ambassador](https://img.shields.io/badge/-Ambassador-3A2C7C?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTAgMjUwIj48cGF0aCBmaWxsPSIjM0EyQzdDIiBkPSJNMTI1IDBDNTUuOSAwIDAgNTUuOSAwIDEyNXM1NS45IDEyNSAxMjUgMTI1IDEyNS01NS45IDEyNS0xMjVTMTk0LjEgMCAxMjUgMHoiLz48L3N2Zz4=)
 
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
